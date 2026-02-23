@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JobTrack — Application Tracker</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+<style>
+*{
+    font-family: "Outfit", sans-serif;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <div class="logo-dot"></div>
+    Job Application Tracker
+  </div>
+  <div class="header-badge">Application Tracker</div>
+</header>
+
+<main>
+  <!-- DASHBOARD -->
+  <div class="stats-grid">
+    <div class="stat-card total">
+      <div class="stat-label">Total Applied</div>
+      <div class="stat-number" id="totalCount">8</div>
+      <div class="stat-sub">All applications</div>
+    </div>
+    <div class="stat-card interview">
+      <div class="stat-label">Interview</div>
+      <div class="stat-number" id="interviewCount">0</div>
+      <div class="stat-sub">Shortlisted</div>
+    </div>
+    <div class="stat-card rejected">
+      <div class="stat-label">Rejected</div>
+      <div class="stat-number" id="rejectedCount">0</div>
+      <div class="stat-sub">Closed applications</div>
+    </div>
+    <div class="stat-card pending">
+      <div class="stat-label">Pending</div>
+      <div class="stat-number" id="pendingCount">8</div>
+      <div class="stat-sub">Awaiting response</div>
+    </div>
+  </div>
+
+  <!-- JOBS SECTION -->
+  <div class="section-header ">
+    <div class="section-title">
+      Available Jobs
+      <span class="count-badge" id="sectionCount">8 jobs</span>
+    </div>
+  </div>
+
+  <div class="tabs">
+    <button class="tab-btn active" onclick="switchTab('all')">
+      All <span class="tab-count" id="allTabCount">8</span>
+    </button>
+    <button class="tab-btn" onclick="switchTab('interview')">
+      Interview <span class="tab-count" id="interviewTabCount">0</span>
+    </button>
+    <button class="tab-btn" onclick="switchTab('rejected')">
+      Rejected <span class="tab-count" id="rejectedTabCount">0</span>
+    </button>
+  </div>
+
+  <div class="cards-grid" id="cardsContainer"></div>
+</main>  
+
+</script>
+<script src="assign4.js"></script>
+</body>
+</html>
